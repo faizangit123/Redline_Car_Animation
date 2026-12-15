@@ -1,0 +1,17 @@
+node_modules/
+dist/
+*.log
+proof/page@*.webm
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Deployment
+.vercel/
+.netlify/
+
+# System files
+.DS_Store
+Thumbs.db
